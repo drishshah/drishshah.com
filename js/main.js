@@ -5,7 +5,7 @@
   var P = "assets/photos/";
   var PROJECTS = {
     vibe: {
-      tag: "Vibe Robotics", year: "2026", url: "https://www.viberobotics.co/",
+      tag: "Vibe Robotics (YC W27)", year: "2026", url: "https://www.viberobotics.co/",
       title: "Vibe 01 Grippers and Humanoid Hardware",
       hl: "Laundry handling gripper",
       what: "Grippers and end effectors for the Vibe 01 home humanoid, plus hardware across its drive system, chassis and actuation.",
